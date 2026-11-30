@@ -231,3 +231,4 @@ function save(){
 window.onhashchange=()=>{const h=location.hash.slice(1),next=TABS[h]?h:'lessons';if(next!==tab){tab=next;picked=null;render()}};
 render();
 status('Дані зберігаються в цьому браузері');
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
